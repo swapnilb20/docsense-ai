@@ -1,0 +1,10 @@
+unstructured[pdf]
+langchain
+langchain-community
+langchain-chroma
+python-dotenv
+sentence-transformers
+google-generativeai
+faiss-cpu
+numpy
+pandas
